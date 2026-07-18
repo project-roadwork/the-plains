@@ -1,4 +1,4 @@
-# Legacy Reroute: The Plains [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+# Legacy Reroute: The Plains [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) ![visitors](https://visitor-badge.laobi.icu/badge?page_id=project-roadwork.the-plains.git&left_text=Git%20visitors&right_color=%2398613d)
 
 **Group / Jurisdiction: Project Roadwork**
 
